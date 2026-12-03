@@ -63,5 +63,5 @@
 git clone https://github.com
 cd fine-grained-flower-classification
 pip install -r requirements.txt
-jupyter notebook notebooks/flower_classification.ipynb
+jupyter notebook notebooks/pet_CNN_classification.ipynb
 ```
